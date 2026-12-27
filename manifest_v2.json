@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "复古影院灯牌环绕双线数字，三组暖光沿拱形边框顺时针追逐。电影票、胶片和放映标牌拼成一幅色彩明快的夜场海报。\n\n上排显示小时，下排显示分钟。亮屏时跑马灯自动循环，无需操作。开启息屏显示后，灯光与海报隐去，黑底灰字保留时分。",
+    "icon" : "media/icon.png",
+    "id" : "979872022362",
+    "name" : "午夜放映",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
